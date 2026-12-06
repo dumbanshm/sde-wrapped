@@ -1,0 +1,11 @@
+{
+  "name": "Your Name", "year": 2026, "hero_sub": "Your year, in numbers.",
+  "auto_awards": true,
+  "scores": [{"label":"Execution","value":8},{"label":"Learning","value":8},{"label":"Consistency","value":5}],
+  "words": ["Builder.","Nocturnal.","Restless."],
+  "ticker_words": ["PROJECT A","PROJECT B","PROJECT C"], "ticker_words2": ["SHIP","POLISH","REPEAT"],
+  "ticker_kicker": "Things you touched", "ticker_value": 12, "ticker_unit": "projects",
+  "future_weeks": 26, "future_label": "next chapter",
+  "ticket": {"title": "Next stop", "sub": "Jan → Jun"},
+  "end_lines": ["Fewer trailers.", "More users."]
+}
